@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b110e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="robots" content="noindex, nofollow, noarchive, noimageindex" />
+  <meta name="author" content="Fito Girolami y Catalina Lucz-Ligeti · La Casa del Duende®" />
+  <meta name="copyright" content="© 2026 Fito Girolami y Catalina Lucz-Ligeti. Todos los derechos reservados." />
+  <meta name="description" content="Mundo Mágico AR — Experiencia de realidad aumentada del Museo de Arte La Aldea Mágica. Tecnología desarrollada por La Casa del Duende®." />
+  <link rel="canonical" href="https://aldeamagica.art/ar/" />
+  <link rel="icon" type="image/png" sizes="48x48" href="./media/emblem.png" />
+  <title>Mundo Mágico AR · Museo de Arte La Aldea Mágica</title>
+  <script>
+    if (location.protocol === 'http:' && location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
+      location.replace('https://' + location.host + location.pathname + location.search + location.hash);
+    }
+  </script>
+  <link rel="stylesheet" href="./s.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./lib/three.module.js",
+        "three/addons/": "./lib/addons/",
+        "mindar-image-three": "./lib/mindar-image-three.prod.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="ar-stage" class="ar-stage" aria-hidden="true"></div>
+
+  <div id="videoguide-overlay" class="vg-overlay is-hidden" role="dialog" aria-modal="true" aria-label="Reproducción de video">
+    <video
+      id="shared-video"
+      class="shared-video"
+      playsinline
+      webkit-playsinline
+      preload="none"
+      controlsList="nodownload noplaybackrate"
+      disablePictureInPicture
+      disableRemotePlayback
+      crossorigin="anonymous"
+    ></video>
+  </div>
+
+  <main id="welcome-screen" class="welcome-screen" role="main">
+    <div class="welcome-content">
+      <img class="brand-emblem" src="./media/emblem.png" alt="La Casa del Duende" width="56" height="56" />
+      <p class="museum-eyebrow">Museo de Arte La Aldea Mágica</p>
+      <h1 class="brand-title">Mundo Mágico <em>AR</em></h1>
+      <p id="collection-subtitle" class="collection-subtitle">La Aldea Mágica — Videoguía</p>
+
+      <button type="button" id="btn-start" class="btn-start" disabled>
+        Comenzar
+      </button>
+
+      <p id="welcome-status" class="welcome-status" aria-live="polite"></p>
+
+      <footer class="welcome-attribution">
+        <strong>Mundo Mágico AR</strong><br />
+        Tecnología desarrollada por <a href="https://lacasadelduende.art" target="_blank" rel="noopener">La Casa del Duende®</a><br />
+        © 2026 Fito Girolami y Catalina Lucz-Ligeti.<br />
+        <a href="./aviso-legal.html">Todos los derechos reservados.</a>
+      </footer>
+    </div>
+  </main>
+
+  <div id="ar-loading" class="ar-loading is-hidden" role="status" aria-live="polite">
+    <div class="spinner" aria-hidden="true"></div>
+  </div>
+
+  <div id="scan-guide" class="scan-guide is-hidden" aria-live="polite">
+    <div class="scan-frame" aria-hidden="true">
+      <span class="corner tl"></span>
+      <span class="corner tr"></span>
+      <span class="corner bl"></span>
+      <span class="corner br"></span>
+    </div>
+    <p class="scan-caption">Apunta hacia la imagen</p>
+  </div>
+
+  <button type="button" id="btn-close-playback" class="btn-close-playback is-hidden" aria-label="Cerrar video y volver al escáner">
+    ✕
+  </button>
+
+  <button type="button" id="btn-enable-sound" class="btn-floating is-hidden" aria-label="Activar sonido">
+    Activar sonido
+  </button>
+
+  <button type="button" id="btn-tap-play" class="btn-floating is-hidden" aria-label="Reproducir">
+    Tocar para reproducir
+  </button>
+
+  <section id="error-screen" class="error-screen is-hidden" role="alertdialog" aria-modal="true" aria-labelledby="error-title">
+    <div class="error-card">
+      <h2 id="error-title"></h2>
+      <p id="error-message"></p>
+      <button type="button" id="btn-error-retry" class="btn-start">Reintentar</button>
+    </div>
+  </section>
+
+  <script type="module" src="./app.bundle.min.js"></script>
+</body>
+</html>

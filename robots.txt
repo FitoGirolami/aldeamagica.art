@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /ar/
 
 Sitemap: https://aldeamagica.art/sitemap.xml
