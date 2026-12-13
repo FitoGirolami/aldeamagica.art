@@ -371,6 +371,9 @@ img {
   gap: 1px;
   background: var(--line);
 }
+.facts-inner.six {
+  grid-template-columns: repeat(3, 1fr);
+}
 .fact {
   background: var(--leaf);
   padding: 16px 14px;
@@ -969,6 +972,7 @@ img {
     margin-top: 4px;
   }
   .facts-inner,
+  .facts-inner.six,
   .grid-2,
   .grid-3,
   .exp-grid,
