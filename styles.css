@@ -305,9 +305,18 @@ img {
 }
 .entry h1 {
   font-size: clamp(2.55rem, 6.2vw, 5.1rem);
-  margin: 16px 0 18px;
+  margin: 16px 0 14px;
   color: var(--forest);
   letter-spacing: -0.038em;
+}
+.hero-subtitle {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: clamp(1.24rem, 2.5vw, 1.72rem);
+  font-weight: 500;
+  line-height: 1.32;
+  color: var(--forest-2);
+  max-width: 780px;
+  margin: 0 auto 18px;
 }
 .entry.left-align {
   text-align: left;
