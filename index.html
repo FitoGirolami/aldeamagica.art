@@ -1,160 +1,556 @@
 <!DOCTYPE html>
 <html lang="es-EC">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>La Aldea Mágica en Baños | Museo de arte con duendes y hadas</title>
-<meta name="description" content="Visitá La Aldea Mágica Museo de Arte en Baños de Agua Santa. Jardín con esculturas de duendes y hadas, iluminación y audioguías en español, inglés y KIDS." />
-<meta name="author" content="Fito Girolami, Catalina Lucz-Ligeti" />
-<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
-<meta name="theme-color" content="#27382f" />
-<link rel="canonical" href="https://aldeamagica.art/" />
-<meta property="og:type" content="website" />
-<meta property="og:locale" content="es_EC" />
-<meta property="og:site_name" content="La Aldea Mágica" />
-<meta property="og:title" content="La Aldea Mágica en Baños | Museo de arte con duendes y hadas" />
-<meta property="og:description" content="Un jardín cultural para recorrer con audioguía, arte, duendes, naturaleza e historias." />
-<meta property="og:url" content="https://aldeamagica.art/" />
-<meta property="og:image" content="https://aldeamagica.art/imagenes/AldeaBanner.jpg" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Aldea Mágica en Baños de Agua Santa" />
-<meta name="twitter:description" content="Arte, duendes, naturaleza y recorrido recomendado con audioguía en Baños de Agua Santa." />
-<meta name="twitter:image" content="https://aldeamagica.art/imagenes/AldeaBanner.jpg" />
-<link rel="icon" href="/imagenes/favicon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": [
-        "TouristAttraction",
-        "Museum",
-        "Place"
-      ],
-      "@id": "https://aldeamagica.art/#attraction",
-      "name": "La Aldea Mágica Museo de Arte",
-      "sameAs": [
-        "https://remab.culturaypatrimonio.gob.ec/perfilrepositorio?hash=d89d11936ead8dcd5b26e32880caa536&state"
-      ],
-      "alternateName": [
-        "Aldea Mágica Baños",
-        "La Aldea Mágica Baños de Agua Santa"
-      ],
-      "description": "Museo de arte y jardín escultórico con duendes y hadas originales, recorridos interpretativos en español, inglés y Aventura KIDS, en Baños de Agua Santa, Ecuador.",
-      "url": "https://aldeamagica.art/",
-      "image": [
-        "https://aldeamagica.art/imagenes/AldeaBanner.jpg",
-        "https://aldeamagica.art/imagenes/aldea1.jpg",
-        "https://aldeamagica.art/imagenes/aldea6.jpg"
-      ],
-      "telephone": "+593996265267",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "Calle Oriente, sector Coliseo",
-        "addressLocality": "Baños de Agua Santa",
-        "addressRegion": "Tungurahua",
-        "addressCountry": "EC"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -1.392265,
-        "longitude": -78.417292
-      },
-      "containsPlace": {
-        "@id": "https://lacasadelduende.art/#visita"
-      }
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://lacasadelduende.art/#organization",
-      "name": "La Casa del Duende",
-      "url": "https://lacasadelduende.art/",
-      "foundingDate": "2014"
-    },
-    {
-      "@type": "TouristAttraction",
-      "@id": "https://lacasadelduende.art/#visita",
-      "name": "La Casa del Duende",
-      "url": "https://lacasadelduende.art/visitar.html",
-      "provider": {
-        "@id": "https://lacasadelduende.art/#organization"
-      },
-      "containedInPlace": {
-        "@id": "https://aldeamagica.art/#attraction"
-      }
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://aldeamagica.art/#website",
-      "name": "La Aldea Mágica",
-      "url": "https://aldeamagica.art/",
-      "inLanguage": "es-EC"
-    },
-    {
-      "@type": "WebPage",
-      "@id": "https://aldeamagica.art/#webpage",
-      "url": "https://aldeamagica.art/",
-      "name": "Aldea Mágica en Baños de Agua Santa, Ecuador | Arte y duendes",
-      "description": "Página principal de La Aldea Mágica: experiencia cultural, recorrido con audioguía e información para visitar.",
-      "isPartOf": {
-        "@id": "https://aldeamagica.art/#website"
-      },
-      "about": {
-        "@id": "https://aldeamagica.art/#attraction"
-      },
-      "dateModified": "2026-12-04T00:00:00-05:00",
-      "inLanguage": "es-EC"
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "¿La audioguía está incluida?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. El acceso a las audioguías está incluido con la entrada y es la forma recomendada de recorrer La Aldea Mágica. Hay opciones en español, inglés y Aventura KIDS."
-          }
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La Aldea Mágica en Baños | Descubre el lado mágico y fantástico</title>
+  <meta name="description" content="Descubre el lado mágico y fantástico de Baños: jardín-museo de arte con duendes y hadas, iluminación nocturna, audioguías ES/EN/KIDS y realidad aumentada." />
+  <meta name="author" content="Fito Girolami, Catalina Lucz-Ligeti" />
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
+  <meta name="theme-color" content="#24362c" />
+  <link rel="canonical" href="https://aldeamagica.art/" />
+  <link rel="alternate" hreflang="es-EC" href="https://aldeamagica.art/" />
+  <link rel="alternate" hreflang="en" href="https://aldeamagica.art/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://aldeamagica.art/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_EC" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:site_name" content="La Aldea Mágica" />
+  <meta property="og:title" content="La Aldea Mágica en Baños | Descubre el lado mágico y fantástico" />
+  <meta property="og:description" content="Explora un jardín habitado por duendes, hadas y criaturas fantásticas en Baños de Agua Santa. Senderos, iluminación nocturna, audioguías incluidas y realidad aumentada." />
+  <meta property="og:url" content="https://aldeamagica.art/" />
+  <meta property="og:image" content="https://aldeamagica.art/imagenes/AldeaBanner.jpg" />
+  <meta property="og:image:alt" content="La Aldea Mágica: jardín-museo de arte con esculturas de duendes y hadas en Baños de Agua Santa" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="La Aldea Mágica en Baños | Descubre el lado mágico y fantástico" />
+  <meta name="twitter:description" content="Senderos entre naturaleza, esculturas originales de duendes y hadas, iluminación nocturna y audioguías ES/EN/KIDS en Baños de Agua Santa." />
+  <meta name="twitter:image" content="https://aldeamagica.art/imagenes/AldeaBanner.jpg" />
+
+  <link rel="icon" type="image/png" href="/imagenes/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["TouristAttraction", "Museum", "Place"],
+        "@id": "https://aldeamagica.art/#attraction",
+        "name": "La Aldea Mágica Museo de Arte",
+        "alternateName": [
+          "Aldea Mágica Baños",
+          "La Aldea Mágica Baños de Agua Santa"
+        ],
+        "description": "Jardín-museo de arte en Baños de Agua Santa con esculturas originales de duendes, hadas y criaturas fantásticas creadas por Fito Girolami y Catalina Lucz-Ligeti. Incluye recorridos con audioguía en español, inglés y Aventura KIDS, iluminación nocturna y estaciones de realidad aumentada.",
+        "url": "https://aldeamagica.art/",
+        "sameAs": [
+          "https://remab.culturaypatrimonio.gob.ec/perfilrepositorio?hash=d89d11936ead8dcd5b26e32880caa536&state",
+          "https://instagram.com/aldea.magica"
+        ],
+        "image": [
+          "https://aldeamagica.art/imagenes/AldeaBanner.jpg",
+          "https://aldeamagica.art/imagenes/aldea17.jpg",
+          "https://aldeamagica.art/imagenes/aldea8.jpg",
+          "https://aldeamagica.art/imagenes/aldea14.jpg"
+        ],
+        "creator": [
+          {"@type": "Person", "name": "Fito Girolami", "url": "https://fitogirolami.art/"},
+          {"@type": "Person", "name": "Catalina Lucz-Ligeti", "url": "https://catalinaluczligeti.art/"}
+        ],
+        "telephone": "+593996265267",
+        "email": "contacto@lacasadelduende.art",
+        "hasMap": "https://maps.app.goo.gl/Exm64UHQDLVsebL7A",
+        "isAccessibleForFree": false,
+        "publicAccess": true,
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Calle Oriente, sector Coliseo",
+          "addressLocality": "Baños de Agua Santa",
+          "addressRegion": "Tungurahua",
+          "postalCode": "180250",
+          "addressCountry": "EC"
         },
-        {
-          "@type": "Question",
-          "name": "¿Qué necesito para usar la audioguía?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Se recomienda traer celular con batería y auriculares para escuchar las historias sin perder los sonidos del jardín."
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -1.392265,
+          "longitude": -78.417292
+        },
+        "openingHoursSpecification": [
+          {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "16:00", "closes": "21:00"},
+          {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "16:00", "closes": "22:00"},
+          {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "11:00", "closes": "22:00"},
+          {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "21:00"}
+        ],
+        "offers": [
+          {"@type": "Offer", "name": "Entrada adultos con acceso a audioguías", "price": "4", "priceCurrency": "USD"},
+          {"@type": "Offer", "name": "Entrada niños y tercera edad con acceso a audioguías", "price": "2", "priceCurrency": "USD"}
+        ],
+        "containsPlace": {"@id": "https://lacasadelduende.art/#visita"}
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://lacasadelduende.art/#organization",
+        "name": "La Casa del Duende",
+        "url": "https://lacasadelduende.art/",
+        "foundingDate": "2014"
+      },
+      {
+        "@type": "TouristAttraction",
+        "@id": "https://lacasadelduende.art/#visita",
+        "name": "La Casa del Duende",
+        "url": "https://lacasadelduende.art/visitar.html",
+        "provider": {"@id": "https://lacasadelduende.art/#organization"},
+        "containedInPlace": {"@id": "https://aldeamagica.art/#attraction"}
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://aldeamagica.art/#website",
+        "name": "La Aldea Mágica",
+        "url": "https://aldeamagica.art/",
+        "inLanguage": ["es-EC", "en"]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://aldeamagica.art/#webpage",
+        "url": "https://aldeamagica.art/",
+        "name": "La Aldea Mágica en Baños | Descubre el lado mágico y fantástico",
+        "description": "Descubre el lado mágico y fantástico de Baños de Agua Santa en La Aldea Mágica: jardín-museo de arte con duendes, hadas, iluminación nocturna, audioguías y realidad aumentada.",
+        "isPartOf": {"@id": "https://aldeamagica.art/#website"},
+        "about": {"@id": "https://aldeamagica.art/#attraction"},
+        "dateModified": "2026-12-13T00:00:00-05:00",
+        "inLanguage": "es-EC"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué se puede vivir en La Aldea Mágica en Baños de Agua Santa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Puedes recorrer senderos entre naturaleza y esculturas originales de duendes y hadas, observar el cambio del jardín al anochecer, compartir Aventura KIDS en familia, escuchar las audioguías incluidas, activar estaciones de realidad aumentada en sitio y conocer La Casa del Duende."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿La audioguía está incluida con la entrada?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. El acceso a las audioguías en español, inglés y Aventura KIDS está incluido con la entrada ($4 USD adultos y $2 USD niños y tercera edad). Recomendamos traer celular cargado y auriculares."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto dura el recorrido y cuál es el mejor horario?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La visita suele durar entre 20 y 45 minutos a tu propio ritmo. Llegar al atardecer permite recorrer el jardín con luz natural y luego ver su iluminación nocturna."
+            }
           }
-        }
-      ]
-    }
-  ]
-}
-</script>
-<style>
-:root{--forest:#27382f;--forest-2:#334b3d;--moss:#66785f;--sage:#aab7a0;--mist:#eef2eb;--leaf:#dfe8d8;--soil:#6f5b48;--cream:#fafbf7;--ink:#26302a;--muted:#687169;--line:rgba(39,56,47,.17);--max:1180px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--mist);color:var(--ink);font-family:'Manrope',Arial,sans-serif;line-height:1.72}h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.08;font-weight:600}a{color:var(--forest-2);text-underline-offset:4px}img{display:block;width:100%;height:auto}.nav{position:sticky;top:0;z-index:100;background:rgba(39,56,47,.94);backdrop-filter:blur(12px)}.nav-inner{max-width:var(--max);margin:auto;padding:11px 22px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand,.links a{color:#eef3ec;text-decoration:none}.brand{font-family:'Fraunces',Georgia,serif;font-size:1.18rem}.links{display:flex;gap:17px;align-items:center;flex-wrap:wrap}.links a{font-size:.86rem;font-weight:600}.visit{padding:9px 16px;border:1px solid rgba(255,255,255,.45);border-radius:7px 22px 7px 22px}.hero-image{background:#17251e}.hero-image img{max-height:760px;object-fit:cover;object-position:center 43%}.entry{background:var(--cream);padding:82px 22px 70px;text-align:center}.entry-inner{max-width:980px;margin:auto}.label{display:inline-flex;align-items:center;gap:9px;color:var(--moss);font-size:.78rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase}.label:before{content:"";width:38px;height:1px;background:var(--sage)}.entry h1{font-size:clamp(3rem,7vw,6.2rem);margin:18px 0;color:var(--forest);letter-spacing:-.045em}.lead{max-width:820px;margin:0 auto;color:#566159;font-size:clamp(1.08rem,2vw,1.35rem)}.poetic{font-family:'Fraunces',Georgia,serif;color:var(--moss);font-size:1.22rem}.buttons{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 23px;border:1px solid var(--forest);border-radius:9px 25px 9px 25px;background:var(--forest);color:#fff;text-decoration:none;font-weight:700}.btn.secondary{background:transparent;color:var(--forest)}.facts{background:var(--leaf);border-block:1px solid var(--line)}.facts-inner{max-width:var(--max);margin:auto;padding:22px;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line)}.fact{background:var(--leaf);padding:18px;text-align:center}.fact strong{display:block;font-family:'Fraunces',Georgia,serif;color:var(--forest)}.section{max-width:var(--max);margin:auto;padding:96px 22px}.section-head{max-width:760px;margin-bottom:45px}.section-head h2,.territory h2{font-size:clamp(2.45rem,5vw,4.3rem);color:var(--forest);margin:12px 0 15px}.section-head p,.card p,.territory p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.card{padding-left:26px;border-left:1px solid var(--sage)}.card h3{font-size:1.6rem;color:var(--forest)}.territory{background:var(--leaf)}.territory-inner{max-width:var(--max);margin:auto;padding:94px 22px;display:grid;grid-template-columns:1.12fr .88fr;gap:42px}.territory-card{padding:34px;border:1px solid var(--line);background:rgba(255,255,255,.55);border-radius:62px 10px 62px 10px}.audio{background:var(--forest);color:#eef3ec}.audio-inner{max-width:var(--max);margin:auto;padding:100px 22px}.audio .label{color:#c9d8c3}.audio h2{font-size:clamp(2.7rem,5.7vw,5rem);color:#fff;margin:13px 0 18px}.audio p{color:#ced8cb;max-width:820px}.audio-reco{margin:28px 0;padding:22px 24px;border-left:3px solid #d9e5d4;background:rgba(255,255,255,.07);max-width:850px}.audio-reco strong{color:#fff}.audio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.audio-item{padding:25px;border:1px solid rgba(255,255,255,.18);border-radius:26px 8px 26px 8px;background:rgba(255,255,255,.06)}.audio-item h3{color:#fff}.audio .btn{margin-top:30px;background:#d9e5d4;color:var(--forest);border-color:#d9e5d4}.light{max-width:var(--max);margin:auto;padding:100px 22px;display:grid;grid-template-columns:1.12fr .88fr;gap:46px;align-items:center}.light img{border-radius:80px 12px 80px 12px}.light h2{font-size:clamp(2.4rem,4.8vw,4.1rem);color:var(--forest)}.light p{color:var(--muted)}.end{background:var(--soil);color:#fff;text-align:center;padding:78px 22px}.end h2{font-size:clamp(2.5rem,5vw,4.4rem);margin:0}.end p{color:#eadfd2}.footer{background:#1c2a22;color:#cbd7cb;padding:42px 22px;text-align:center;font-size:.86rem}.footer a{color:#edf3ec}@media(max-width:850px){.nav{position:relative}.nav-inner{flex-direction:column;align-items:flex-start}.facts-inner,.grid,.audio-grid,.territory-inner,.light{grid-template-columns:1fr}.entry h1{font-size:clamp(2.7rem,14vw,4.3rem)}}
-</style>
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-<nav class="nav"><div class="nav-inner"><a class="brand" href="/">La Aldea Mágica</a><div class="links"><a href="#descubrir">Recorrido</a><a href="#audioguia">Audioguía</a><a href="/duendes-de-banos.html">Duendes de Baños</a><a class="visit" href="/visitar.html">Planificá tu visita</a></div></div></nav>
-<header class="hero-image"><img src="/imagenes/AldeaBanner.jpg" alt="La Aldea Mágica en Baños de Agua Santa" /></header>
-<main>
-<section class="entry"><div class="entry-inner"><span class="label">Arte y cultura en Baños de Agua Santa</span><h1>Aldea Mágica en Baños de Agua Santa, Ecuador</h1><p class="lead">Entre senderos, hojas y pequeños personajes, hay detalles que solo aparecen cuando miramos despacio. La Aldea Mágica es un jardín-museo de arte creado por Fito Girolami y Catalina Lucz-Ligeti, donde las esculturas originales conviven con la naturaleza y las historias.</p><p class="poetic">Entrá al recorrido. Mirá despacio. Seguí tu curiosidad.</p><div class="buttons"><a class="btn" href="/visitar.html">Planificar mi visita</a><a class="btn secondary" href="https://maps.app.goo.gl/Exm64UHQDLVsebL7A">Cómo llegar</a></div></div></section>
-<section class="section" id="museo-remab" aria-labelledby="titulo-remab"><div class="section-head"><span class="label">Registro cultural · REMAB</span><h2 id="titulo-remab">Un museo de arte entre duendes y hadas</h2><p><strong>La Aldea Mágica Museo de Arte forma parte del Registro Ecuatoriano de Museos, Archivos Históricos y Bibliotecas (REMAB).</strong> Paseá por el jardín y descubrí las figuras del duende y el hada desde la creación artística de Fito Girolami y Catalina Lucz-Ligeti.</p><p>La visita con audioguía invita a aprender sobre símbolos, naturaleza y bondad, y a comprender cómo se construyen las creencias y la superstición. Una experiencia cultural para observar, disfrutar y hacerse preguntas en Baños de Agua Santa.</p><p><a href="/museo-de-arte-remab.html">Conocer el museo y su registro REMAB →</a> · <a href="https://remab.culturaypatrimonio.gob.ec/perfilrepositorio?hash=d89d11936ead8dcd5b26e32880caa536&amp;state">Consultar ficha oficial</a></p></div></section>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
 
-<section class="facts"><div class="facts-inner"><div class="fact"><strong>$4 USD</strong><span>Adultos</span></div><div class="fact"><strong>$2 USD</strong><span>Niños y tercera edad</span></div><div class="fact"><strong>Audioguías incluidas</strong><span>Español · English · KIDS</span></div><div class="fact"><strong>Celular + auriculares</strong><span>Recomendados para el recorrido</span></div></div></section>
-<section class="section" aria-labelledby="casa-del-duende"><div class="section-head"><span class="label">Dos nombres · una relación clara</span><h2 id="casa-del-duende">La Casa del Duende está dentro de La Aldea Mágica</h2><p><strong>La Casa del Duende®</strong> es la casa-taller y el proyecto artístico cuyos antecedentes se remontan a 2011, con presencia documentada en Baños en 2012, retorno en 2013 y primer local con nombre propio en 2014, según reconstrucción testimonial. <strong>La Aldea Mágica</strong> es el jardín cultural abierto en 2018 donde actualmente se realiza la experiencia presencial, en Calle Oriente, sector Coliseo.</p><p><a href="https://lacasadelduende.art/donde-queda-la-casa-del-duende.html">Consultar ubicación e identidad oficial →</a></p></div></section>
-<section class="section" id="descubrir"><div class="section-head"><span class="label">Una experiencia cultural diferente</span><h2>Un jardín para mirar con atención</h2><p>No hace falta encontrarlo todo de inmediato. Las esculturas, la vegetación y las pequeñas narraciones invitan a detenerse, volver a mirar y descubrir algo distinto en cada rincón.</p></div><div class="grid"><article class="card"><h3>Habitantes originales</h3><p>Duendes, hadas y criaturas simbólicas creadas a mano.</p></article><article class="card"><h3>Un paisaje que cambia</h3><p>Musgo, piedra, madera, agua y vegetación transforman la obra con la hora y la luz.</p></article><article class="card"><h3>Historias abiertas</h3><p>Los personajes invitan a pensar imaginación, memoria, bondad y territorio.</p></article></div></section>
-<section class="territory"><div class="territory-inner"><div><span class="label">Descubrir el territorio</span><h2>¿Qué hacer en Baños de Agua Santa?</h2><p>Baños también posee artistas, artesanos, relatos y proyectos culturales independientes. Preparamos una guía para combinar naturaleza, cultura, experiencias con niños y recorridos nocturnos.</p><a class="btn" href="https://turismotungurahua.com/que-hacer-en-banos-ecuador/">Explorar la guía de Baños</a></div><div class="territory-card"><h3>Lugares, cultura y naturaleza</h3><p>Cascadas, termas, experiencias culturales, propuestas con niños y alternativas para descubrir Baños con más tiempo.</p></div></div></section>
-<section class="audio" id="audioguia"><div class="audio-inner"><span class="label">La forma recomendada de recorrer la Aldea</span><h2>Recorrido con audioguía</h2><p>Podés caminar libremente, pero recomendamos hacer la visita con audioguía: transforma las esculturas y rincones en una experiencia interpretativa, porque suma contexto, historias, símbolos y preguntas sin obligarte a seguir a un guía presencial.</p><div class="audio-reco"><strong>Nuestra recomendación:</strong> llegá con el celular cargado y auriculares, elegí tu recorrido y reservá entre 20 y 45 minutos, según tus pausas y los audios que elijas. Podés detener, repetir o saltear audios y seguir siempre a tu propio ritmo.</div><div class="audio-grid"><article class="audio-item"><h3>Audioguía en español</h3><p>Historia, personajes, piezas y contexto cultural de la obra.</p></article><article class="audio-item"><h3>English Audio Guide</h3><p>Interpretive route for international visitors.</p></article><article class="audio-item"><h3>Aventura KIDS</h3><p>Nueve estaciones pensadas especialmente para familias y niños curiosos.</p></article></div><a class="btn" href="/visitar.html#audioguias">Ver cómo funciona el recorrido con audioguía</a><p style="margin-top:16px;font-size:.9rem"><a href="/ar/" style="color:#d9e5d4">Abrir experiencia de Realidad Aumentada (Mundo Mágico AR) →</a></p></div></section>
-<section class="light"><img src="/imagenes/aldea6.jpg" alt="Iluminación nocturna de La Aldea Mágica" loading="lazy" /><div><span class="label">Cambios de luz</span><h2>Del atardecer a la noche</h2><p>El jardín cambia cuando cae la luz. Por eso recomendamos, cuando sea posible, comenzar con claridad natural y terminar viendo la iluminación nocturna.</p><a href="/visitar.html">Horarios, entradas y ubicación →</a></div></section>
-<section class="end"><h2>Traé auriculares. El resto lo hace el jardín.</h2><p>La audioguía está incluida con la entrada.</p><div class="buttons"><a class="btn" href="/visitar.html#audioguias">Preparar el recorrido</a></div></section>
+  <nav class="nav" aria-label="Navegación principal">
+    <div class="nav-inner">
+      <a class="brand" href="/">La Aldea Mágica</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menú</button>
+      <div class="links" id="nav-links">
+        <a href="#experiencias">Experiencias</a>
+        <a href="/banos-magico-y-fantastico.html">Baños mágico</a>
+        <a href="/que-hacer-en-banos-ecuador.html">Qué hacer en Baños</a>
+        <a href="/duendes-de-banos.html">Duendes de Baños</a>
+        <a href="/museo-de-arte-remab.html">Museo REMAB</a>
+        <a class="visit" href="/visitar.html">Planificar visita</a>
+        <a class="lang-pill" href="/en/" lang="en" hreflang="en" aria-label="English version">EN</a>
+      </div>
+    </div>
+  </nav>
 
-<section id="actualizacion-cultural-2026-12" class="end" style="padding-block:2rem"><div style="max-width:72ch;margin-inline:auto;padding-inline:1rem"><p><small>Actualización editorial · <time datetime="2026-12-04">4 de diciembre de 2026</time></small></p><h2>Una experiencia cultural entre duendes y hadas</h2><p>Recomendamos recorrer el jardín sin prisa, observar los detalles de las esculturas y escuchar los relatos de la audioguía. Es una alternativa cultural para familias y viajeros interesados en el arte y la imaginación. La visita propone reflexión, no rituales.</p><div lang="en"><h3>A cultural encounter with goblins and fairies</h3><p>Take time to discover the sculptures, listen to the audio guide and enjoy a family-friendly encounter with art and imagination.</p></div><p><a href="https://aldeamagica.art/visitar.html">Planificar la visita / Plan your visit</a> · <a href="https://lacasadelduende.art/">Conocer la obra / Discover the artwork</a></p></div></section>
-<section class="end" id="guia-familiar"><h2>¿Qué hacer en Baños con niños?</h2><p>Combina arte, naturaleza y relatos en familia.</p><p><a href="https://turismotungurahua.com/banos-con-ninos/">Guía familiar en español</a> · <a href="https://turismotungurahua.com/en/banos-with-kids/" lang="en">Family travel guide in English</a></p></section>
-</main>
-<footer class="footer"><p>© <span id="year"></span> La Aldea Mágica · Baños de Agua Santa, Ecuador<br>Proyecto artístico creado por Fito Girolami y Catalina Lucz-Ligeti.</p><p><a href="/">Inicio</a> · <a href="/visitar.html">Visitar</a> · <a href="https://lacasadelduende.art/">La Casa del Duende</a> · <a href="https://turismotungurahua.com/que-hacer-en-banos-ecuador/">Qué hacer en Baños</a> · <a href="/duendes-de-banos.html">Duendes de Baños</a></p></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body></html>
+  <!-- 1. ATRACCIÓN -->
+  <header class="hero-image">
+    <img src="/imagenes/AldeaBanner.jpg" width="2896" height="1448" fetchpriority="high" alt="La Aldea Mágica en Baños de Agua Santa: jardín de esculturas originales de duendes y hadas con iluminación cálida" />
+  </header>
+
+  <main id="contenido">
+    <section class="entry">
+      <div class="entry-inner">
+        <span class="label">Baños, mágico y fantástico · Jardín-museo en Baños de Agua Santa</span>
+        <h1>Descubre el lado mágico y fantástico de Baños.</h1>
+        <p class="lead">Explora un jardín habitado por duendes, hadas y criaturas fantásticas. Recorre sus senderos, descubre personajes escondidos y déjate sorprender por las historias que cobran vida entre la naturaleza.</p>
+        <p class="poetic">Camina despacio, escucha los relatos y deja que cada rincón despierte tu imaginación.</p>
+        <div class="buttons">
+          <a class="btn" href="/visitar.html">Planificar mi visita</a>
+          <a class="btn secondary" href="#experiencias">Conocer las experiencias</a>
+          <a class="btn secondary" href="https://maps.app.goo.gl/Exm64UHQDLVsebL7A" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="facts" aria-label="Orientación rápida para tu visita">
+      <div class="facts-inner six">
+        <div class="fact"><strong>$4 USD / $2 USD</strong><span>Adultos · Niños y tercera edad (audioguías incluidas)</span></div>
+        <div class="fact"><strong>Calle Oriente, sector Coliseo</strong><span>Baños de Agua Santa · A 10–15 min a pie de la Basílica</span></div>
+        <div class="fact"><strong>20 a 45 minutos</strong><span>Recorrido libre y a tu propio ritmo</span></div>
+        <div class="fact"><strong>Ideal con niños</strong><span>Aventura KIDS incluida con 9 estaciones narradas</span></div>
+        <div class="fact"><strong>De día y de noche</strong><span>Texturas y color con luz natural · Atmósfera iluminada al anochecer</span></div>
+        <div class="fact"><strong>Arte original, no parque temático</strong><span>Esculturas únicas de Fito Girolami y Catalina Lucz-Ligeti · Museo REMAB</span></div>
+      </div>
+    </section>
+
+    <!-- 2. EXPERIENCIA -->
+    <section class="section" id="experiencias" aria-labelledby="titulo-experiencias">
+      <div class="section-head">
+        <span class="label">Siete formas de vivir el jardín</span>
+        <h2 id="titulo-experiencias">Experiencias que te esperan en La Aldea Mágica</h2>
+        <p>Más allá de la adrenalina y las rutas extremas, en Baños existe un paseo diseñado para observar con calma, sorprenderse en familia y conectar con el arte en medio de la vegetación.</p>
+      </div>
+
+      <div class="exp-grid">
+        <article class="exp-card">
+          <div class="exp-media">
+            <span class="exp-tag">Observación</span>
+            <img src="/imagenes/aldea8.jpg" width="1536" height="2048" loading="lazy" alt="Escultura de duende con gorro verde asomado entre ramas y follaje en La Aldea Mágica" />
+          </div>
+          <div class="exp-body">
+            <h3>Encontrar duendes y criaturas fantásticas</h3>
+            <p>Entre troncos, musgo, ramas altas y pequeños claros aparecen duendes, hadas y seres modelados a mano. Cada personaje tiene un gesto distinto y espera a quien mira con curiosidad.</p>
+            <div class="exp-meta"><a href="/duendes-de-banos.html">Conoce la historia de los duendes de Baños →</a></div>
+          </div>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-media">
+            <span class="exp-tag">Senderos</span>
+            <img src="/imagenes/aldea14.jpg" width="1440" height="1800" loading="lazy" alt="Escultura de hada del bosque con cornamenta de pie junto a un sendero rodeado de plantas en La Aldea Mágica" />
+          </div>
+          <div class="exp-body">
+            <h3>Explorar senderos y descubrir personajes</h3>
+            <p>Los caminos serpentean entre plantas, agua y rincones íntimos. No hay prisa ni filas: puedes detenerte, volver atrás y descubrir detalles escondidos a distintas alturas.</p>
+            <div class="exp-meta"><a href="/visitar.html#recorrido">Cómo es el recorrido paso a paso →</a></div>
+          </div>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-media">
+            <span class="exp-tag">En familia</span>
+            <img src="/imagenes/aldea1.jpg" width="1440" height="1800" loading="lazy" alt="Escultura original de duende sonriente tocando un tambor en La Aldea Mágica" />
+          </div>
+          <div class="exp-body">
+            <h3>Compartir una aventura familiar</h3>
+            <p>Un plan seguro y entrañable para viajar con niños en Baños. Con <strong>Aventura KIDS</strong> (nueve estaciones narradas especialmente para ellos), el jardín se convierte en un juego de búsqueda e imaginación.</p>
+            <div class="exp-meta"><a href="/visitar.html#audioguias">Descubrir Aventura KIDS →</a></div>
+          </div>
+        </article>
+
+        <article class="exp-card featured">
+          <div class="exp-media">
+            <span class="exp-tag">Atardecer y noche</span>
+            <img src="/imagenes/aldea17.jpg" width="1440" height="1800" loading="lazy" alt="Sendero nocturno iluminado con luces cálidas y letrero de Bienvenidos entre la vegetación de La Aldea Mágica" />
+          </div>
+          <div class="exp-body">
+            <h3>Vivir la transformación del jardín al anochecer</h3>
+            <p><strong>De día vs. de noche:</strong> con luz natural destacan los detalles del modelado, los colores del follaje y la integración botánica de cada escena; al anochecer, la iluminación cálida transforma las sombras, las expresiones y el silencio del jardín en una atmósfera íntima y envolvente.</p>
+            <p>Si llegas al atardecer, disfrutas ambos recorridos en una sola visita, a pocos minutos a pie del centro de Baños.</p>
+            <div class="exp-meta"><a href="/visitar.html#mejor-horario">Ver horarios y mejor hora para llegar →</a></div>
+          </div>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-media">
+            <span class="exp-tag">Relatos</span>
+            <img src="/imagenes/aldea10.jpg" width="1536" height="2048" loading="lazy" alt="Duende con poncho andino junto a vasija de barro y estación señalizada entre bambú en La Aldea Mágica" />
+          </div>
+          <div class="exp-body">
+            <h3>Escuchar relatos mediante audioguías</h3>
+            <p>Incluidas con tu entrada y reproducibles desde tu celular con auriculares: <strong>Audioguía en español</strong>, <strong>English Audio Guide</strong> y <strong>Aventura KIDS</strong>. Pausa, repite o sigue a tu ritmo.</p>
+            <div class="exp-meta"><a href="#audioguia">Cómo funciona la audioguía →</a></div>
+          </div>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-media">
+            <span class="exp-tag">Interactivo · AR</span>
+            <img src="/imagenes/aldea6.jpg" width="1440" height="1800" loading="lazy" alt="Escultura de duende sentado sobre tronco con placa de estación escaneable para experiencia interactiva en el jardín" />
+          </div>
+          <div class="exp-body">
+            <h3>Descubrir la realidad aumentada</h3>
+            <p>Durante tu visita presencial puedes abrir <strong>Mundo Mágico AR</strong> directamente en el navegador de tu teléfono y apuntar a las placas del recorrido para activar 11 estaciones audiovisuales en sitio, sin descargar aplicaciones.</p>
+            <div class="exp-meta"><a href="/ar/">Abrir Mundo Mágico AR (uso en el jardín) →</a></div>
+          </div>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-media">
+            <span class="exp-tag">Autoría</span>
+            <img src="/imagenes/aldea2.jpg" width="1440" height="1800" loading="lazy" alt="Entrada iluminada de La Casa del Duende dentro de La Aldea Mágica con esculturas originales visibles" />
+          </div>
+          <div class="exp-body">
+            <h3>Conocer obras originales y sus creadores</h3>
+            <p>Cada figura del jardín nace del trabajo artístico de <strong>Fito Girolami y Catalina Lucz-Ligeti</strong>. Dentro del recorrido también visitas <strong>La Casa del Duende®</strong>, su casa-taller y galería de piezas únicas hechas a mano.</p>
+            <div class="exp-meta"><a href="#museo-remab">Conocer la trayectoria y el museo →</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. DIFERENCIACIÓN -->
+    <section class="section-band" id="diferenciacion" aria-labelledby="titulo-diferenciacion">
+      <div class="section">
+        <div class="section-head">
+          <span class="label">Por qué elegir La Aldea Mágica</span>
+          <h2 id="titulo-diferenciacion">Arte original y relatos vivos, no un parque temático convencional</h2>
+          <p>En Baños de Agua Santa existen múltiples escenarios diseñados solo para tomar una fotografía rápida. La Aldea Mágica propone algo esencialmente distinto: un jardín-museo creado y cuidado por sus propios artistas, donde cada personaje nació como escultura irrepetible y cada rincón invita a detenerse, escuchar y sentir.</p>
+        </div>
+        <div class="grid-3">
+          <article class="border-card">
+            <h3>Personajes únicos hechos a mano</h3>
+            <p>Ninguna figura es producida en serie. Cada duende, hada y criatura fantástica surge del oficio escultórico de <strong>Fito Girolami y Catalina Lucz-Ligeti</strong>, creadores de <strong>La Casa del Duende®</strong>.</p>
+          </article>
+          <article class="border-card">
+            <h3>Naturaleza, pausa y relato</h3>
+            <p>La vegetación viva, el agua, el cambio de luz entre el día y la noche y las audioguías convierten el paseo en una experiencia sensible para adultos, parejas y familias con niños.</p>
+          </article>
+          <article class="border-card">
+            <h3>Identidad cultural de Baños</h3>
+            <p>Impulsa el turismo mágico y fantástico de Baños desde el arte contemporáneo y el <strong>Duendismo Cultural</strong>, con respaldo documental y registro oficial en el REMAB.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AUDIOGUÍA Y REALIDAD AUMENTADA -->
+    <section class="dark-band night" id="audioguia" aria-labelledby="titulo-audioguia">
+      <div class="dark-inner">
+        <span class="label">La forma recomendada de recorrer la Aldea</span>
+        <h2 id="titulo-audioguia">Relatos en tu oído y estaciones interactivas</h2>
+        <p>Puedes caminar libremente por los senderos, pero la experiencia cobra otra dimensión cuando escuchas las audioguías incluidas. Suman historias, símbolos, preguntas y detalles que no se ven a primera vista, sin obligarte a seguir un grupo.</p>
+
+        <div class="grid-3" style="margin-top:32px">
+          <article class="dark-card">
+            <h3>Audioguía en español</h3>
+            <p>Historia de los personajes, procesos creativos, símbolos y contexto cultural, con la voz de Catalina Lucz-Ligeti y la producción y realización de Fito Girolami.</p>
+          </article>
+          <article class="dark-card">
+            <h3>English Audio Guide</h3>
+            <p>A complete interpretive route in English for international travelers exploring unique cultural experiences in Baños de Agua Santa.</p>
+          </article>
+          <article class="dark-card">
+            <h3>Aventura KIDS</h3>
+            <p>Nueve estaciones pensadas especialmente para familias y niños curiosos, con una narración lúdica para observar, imaginar y compartir.</p>
+          </article>
+        </div>
+
+        <div class="dark-note">
+          <strong>Recomendación práctica:</strong> trae tu celular con batería y auriculares para escuchar las historias sin perder los sonidos naturales del jardín. Además, en el recorrido encontrarás estaciones señalizadas compatibles con <a href="/ar/">Mundo Mágico AR</a> (experiencia de realidad aumentada en navegador desarrollada por La Casa del Duende®).
+        </div>
+
+        <div class="buttons left">
+          <a class="btn light-btn" href="/visitar.html#audioguias">Ver cómo funcionan las audioguías</a>
+          <a class="btn ghost-light" href="/ar/">Abrir Mundo Mágico AR</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA AUTÉNTICA DEL JARDÍN -->
+    <section class="section" aria-labelledby="titulo-rincones">
+      <div class="section-head">
+        <span class="label">Fotografías reales del espacio</span>
+        <h2 id="titulo-rincones">Un jardín vivo que cambia con cada mirada</h2>
+        <p>Todas las imágenes de este sitio son fotografías reales de La Aldea Mágica, sus esculturas hechas a mano y sus senderos de día y de noche en Baños de Agua Santa.</p>
+      </div>
+      <div class="gallery-strip">
+        <figure class="gallery-item">
+          <img src="/imagenes/aldea13.jpg" width="1440" height="1800" loading="lazy" alt="Escultura de hada con alas en un sendero de piedra iluminado al anochecer en La Aldea Mágica" />
+          <figcaption>Senderos iluminados al caer la tarde entre hadas y flores.</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="/imagenes/aldea15.jpg" width="1440" height="1800" loading="lazy" alt="Criatura fantástica tipo rana pescando a orillas de un estanque rodeado de vegetación acuática" />
+          <figcaption>Personajes junto al agua y la vegetación andino-amazónica.</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="/imagenes/Aldea9.jpg" width="1536" height="2048" loading="lazy" alt="Duende de gorro rojo trepado sobre una rama de árbol mirando hacia el sendero" />
+          <figcaption>Pequeños habitantes escondidos en lo alto de las ramas.</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="/imagenes/aldea16.jpg" width="1440" height="1800" loading="lazy" alt="Escultura de anciano duende con barba blanca, bastón y vasija iluminado entre cañas de noche" />
+          <figcaption>Esculturas originales con iluminación nocturna en el jardín.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. PLANIFICACIÓN -->
+    <section class="section-leaf" id="planificar" aria-labelledby="titulo-planificar">
+      <div class="section">
+        <div class="section-head center">
+          <span class="label">Planifica tu visita</span>
+          <h2 id="titulo-planificar">Precios, horarios y cómo llegar</h2>
+          <p>Todo lo que necesitas saber para incluir La Aldea Mágica en tu viaje por Baños de Agua Santa.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Entradas y modalidades</h3>
+            <div class="price-row"><span>Adultos</span><strong class="price">$4 USD</strong></div>
+            <div class="price-row"><span>Niños y tercera edad</span><strong class="price">$2 USD</strong></div>
+            <ul style="margin-top:14px">
+              <li><strong>Recorrido libre</strong> a tu propio ritmo (20 a 45 min).</li>
+              <li><strong>Audioguías incluidas:</strong> Español, English y Aventura KIDS.</li>
+              <li><strong>Realidad aumentada</strong> disponible en estaciones del jardín desde tu celular.</li>
+            </ul>
+          </article>
+
+          <article class="card alt">
+            <h3>Horarios habituales</h3>
+            <ul class="hours">
+              <li><strong>Lunes a jueves</strong><span>16:00 – 21:00</span></li>
+              <li><strong>Viernes</strong><span>16:00 – 22:00</span></li>
+              <li><strong>Sábado</strong><span>11:00 – 22:00</span></li>
+              <li><strong>Domingo</strong><span>11:00 – 21:00</span></li>
+            </ul>
+            <div class="notice">En feriados o por mantenimiento los horarios pueden variar. Recomendamos confirmar por WhatsApp antes de salir.</div>
+          </article>
+
+          <article class="card">
+            <h3>Ubicación y recomendaciones</h3>
+            <p><strong>Dirección:</strong> Calle Oriente, sector Coliseo, Baños de Agua Santa, Tungurahua, Ecuador.</p>
+            <p><strong>Cómo llegar:</strong> a 10–15 minutos caminando desde el parque de la Basílica.</p>
+            <p><strong>Qué traer:</strong> celular cargado, auriculares y calzado cómodo. Si puedes, llega al atardecer para ver el jardín con luz natural y luego iluminado.</p>
+            <p><strong>WhatsApp:</strong> <a href="https://wa.me/593996265267" target="_blank" rel="noopener">+593 99 626 5267</a></p>
+          </article>
+        </div>
+
+        <div class="buttons">
+          <a class="btn" href="/visitar.html">Ver guía completa de visita y mapa</a>
+          <a class="btn secondary" href="https://wa.me/593996265267" target="_blank" rel="noopener">Confirmar horario por WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NARRATIVA TERRITORIAL -->
+    <section class="split" id="banos-magico" aria-labelledby="titulo-territorio">
+      <div>
+        <span class="label">Narrativa territorial y cultural</span>
+        <h2 id="titulo-territorio">Baños, mágico y fantástico</h2>
+        <p>Baños de Agua Santa es reconocido por sus cascadas, termas y deportes extremos, pero también alberga un territorio fértil para la imaginación, el arte contemporáneo, la literatura y el asombro frente a la naturaleza andino-amazónica.</p>
+        <p>Aquí lo «mágico» y lo «fantástico» no son promesas sobrenaturales ni superstición: son la capacidad humana de crear historias, dialogar con el paisaje y descubrir lugares culturales inolvidables con niños, en pareja o sin deportes extremos.</p>
+        <div class="buttons left">
+          <a class="btn" href="/banos-magico-y-fantastico.html">Explorar «Baños, mágico y fantástico»</a>
+          <a class="btn secondary" href="/que-hacer-en-banos-ecuador.html">Qué hacer en Baños sin extremos</a>
+        </div>
+      </div>
+      <div class="split-media">
+        <img src="/imagenes/aldea3.jpg" width="1440" height="1800" loading="lazy" alt="Escultura de espíritu del bosque con vestido verde y cornamenta rodeada de árboles en La Aldea Mágica" />
+      </div>
+    </section>
+
+    <!-- 4. LEGITIMIDAD INSTITUCIONAL Y CURATORIAL -->
+    <section class="legitimacy" id="museo-remab" aria-labelledby="titulo-remab">
+      <div class="section">
+        <div class="section-head">
+          <span class="label">Respaldo institucional y curatorial · REMAB</span>
+          <h2 id="titulo-remab">Un museo de arte con autoría, archivo y trayectoria</h2>
+          <p>Detrás del asombro del recorrido hay más de una década de creación artística independiente, investigación cultural y respaldo institucional verificable.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Museo registrado en el REMAB</h3>
+            <p><strong>La Aldea Mágica Museo de Arte</strong> forma parte del <strong>Registro Ecuatoriano de Museos, Archivos Históricos y Bibliotecas (REMAB)</strong>. La visita propone contemplación, arte, imaginación y reflexión, no rituales ni superstición.</p>
+            <p><a href="/museo-de-arte-remab.html">Conocer el museo y su registro →</a><br />
+            <a href="https://remab.culturaypatrimonio.gob.ec/perfilrepositorio?hash=d89d11936ead8dcd5b26e32880caa536&amp;state" target="_blank" rel="noopener">Consultar ficha oficial en REMAB</a></p>
+          </article>
+
+          <article class="card alt">
+            <h3>Fito Girolami y Catalina Lucz-Ligeti</h3>
+            <p>Creadores de <strong>La Casa del Duende®</strong> —cuyos antecedentes se remontan a 2011, con presencia documentada en Baños en 2012, retorno en 2013 y primer local con nombre propio en 2014— y de <strong>La Aldea Mágica</strong>, jardín cultural abierto en 2018 donde hoy se visita el proyecto.</p>
+            <p><a href="https://lacasadelduende.art/donde-queda-la-casa-del-duende.html" target="_blank" rel="noopener">Identidad y ubicación oficial →</a></p>
+          </article>
+
+          <article class="card">
+            <h3>Duendismo Cultural e investigación</h3>
+            <p>La obra se articula desde el <strong>Duendismo Cultural</strong> y una línea de investigación abierta sobre arte fantástico, símbolos contemporáneos y la historia documentada de los duendes en Baños de Agua Santa.</p>
+            <div class="pill-links">
+              <a class="pill-link" href="/duendismo.html">Duendismo</a>
+              <a class="pill-link" href="/duendes-de-banos.html">Duendes de Baños</a>
+              <a class="pill-link" href="/investigacion-viva.html">Investigación viva</a>
+              <a class="pill-link" href="/transparencia.html">Transparencia</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CONVERSIÓN -->
+    <section class="quote-band" aria-labelledby="titulo-cierre">
+      <div class="quote-inner">
+        <h2 id="titulo-cierre">Trae auriculares y curiosidad. El jardín hace el resto.</h2>
+        <p>Las audioguías en español, inglés y Aventura KIDS están incluidas con tu entrada. Abierto todos los días en Calle Oriente, sector Coliseo.</p>
+        <div class="buttons">
+          <a class="btn light-btn" href="/visitar.html">Planificar mi visita</a>
+          <a class="btn ghost-light" href="https://maps.app.goo.gl/Exm64UHQDLVsebL7A" target="_blank" rel="noopener">Abrir en Google Maps</a>
+          <a class="btn ghost-light" href="/en/" lang="en">English Visitor Guide</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <h3>La Aldea Mágica Museo de Arte</h3>
+        <p>Jardín-museo de esculturas de duendes, hadas y criaturas fantásticas en Baños de Agua Santa, Tungurahua, Ecuador. Obra artística de Fito Girolami y Catalina Lucz-Ligeti.</p>
+        <p>Calle Oriente, sector Coliseo · WhatsApp <a href="https://wa.me/593996265267" target="_blank" rel="noopener">+593 99 626 5267</a></p>
+      </div>
+      <div>
+        <h3>Experiencias y visita</h3>
+        <ul>
+          <li><a href="/visitar.html">Horarios, precios y audioguías</a></li>
+          <li><a href="/banos-magico-y-fantastico.html">Baños, mágico y fantástico</a></li>
+          <li><a href="/que-hacer-en-banos-ecuador.html">Qué hacer en Baños Ecuador</a></li>
+          <li><a href="/ar/">Mundo Mágico AR (uso en el jardín)</a></li>
+          <li><a href="/en/" lang="en">Visit in English (Kids &amp; Unique Guide)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Museo, archivo y ecosistema</h3>
+        <ul>
+          <li><a href="/museo-de-arte-remab.html">Museo de Arte REMAB</a></li>
+          <li><a href="/duendes-de-banos.html">Duendes y hadas de Baños</a></li>
+          <li><a href="/duendismo.html">¿Qué es el Duendismo?</a></li>
+          <li><a href="/investigacion-viva.html">Investigación viva</a></li>
+          <li><a href="/transparencia.html">Transparencia y DOIs</a></li>
+          <li><a href="https://lacasadelduende.art/" target="_blank" rel="noopener">La Casa del Duende (taller y obras)</a></li>
+          <li><a href="https://turismotungurahua.com/que-hacer-en-banos-ecuador/" target="_blank" rel="noopener">Guía regional Turismo Tungurahua</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> La Aldea Mágica · Baños de Agua Santa, Ecuador.</span>
+      <span>Proyecto artístico de Fito Girolami y Catalina Lucz-Ligeti · Actualizado el <time datetime="2026-12-13">13 de diciembre de 2026</time>.</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.getElementById('nav-links');
+    if (toggle && navLinks) {
+      toggle.addEventListener('click', () => {
+        const open = navLinks.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', String(open));
+      });
+    }
+  </script>
+</body>
+</html>
