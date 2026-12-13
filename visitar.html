@@ -35,11 +35,24 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["TouristAttraction", "Museum", "Place"],
+        "@type": ["Museum", "TouristAttraction", "Place"],
         "@id": "https://aldeamagica.art/#attraction",
         "name": "La Aldea Mágica Museo de Arte",
         "url": "https://aldeamagica.art/",
-        "description": "Jardín-museo artístico y cultural con esculturas originales de duendes y hadas, iluminación nocturna, audioguías ES/EN/KIDS y realidad aumentada en Baños de Agua Santa.",
+        "description": "Museo-jardín de arte en Baños de Agua Santa habitado por duendes, hadas y criaturas fantásticas creadas por Fito Girolami y Catalina Lucz-Ligeti. Experiencia de turismo cultural con mediación museística en audioguía (ES/EN/KIDS), realidad aumentada e iluminación nocturna.",
+        "sameAs": [
+          "https://remab.culturaypatrimonio.gob.ec/perfilrepositorio?hash=d89d11936ead8dcd5b26e32880caa536&state"
+        ],
+        "creator": [
+          {"@type": "Person", "name": "Fito Girolami", "url": "https://fitogirolami.art/"},
+          {"@type": "Person", "name": "Catalina Lucz-Ligeti", "url": "https://catalinaluczligeti.art/"}
+        ],
+        "knowsAbout": ["Arte fantástico", "Mediación museística", "Interpretación cultural", "Duendismo Cultural"],
+        "touristType": ["Turismo cultural", "Familias con niños", "Educación e interpretación cultural"],
+        "amenityFeature": [
+          {"@type": "LocationFeatureSpecification", "name": "Audioguías de mediación cultural (Español, English y Aventura KIDS)", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Estaciones de mediación audiovisual en Realidad Aumentada (Mundo Mágico AR)", "value": true}
+        ],
         "image": [
           "https://aldeamagica.art/imagenes/AldeaBanner.jpg",
           "https://aldeamagica.art/imagenes/aldea17.jpg",
@@ -157,12 +170,13 @@
 
     <section class="entry">
       <div class="entry-inner">
-        <span class="label">Jardín de duendes y hadas · Baños de Agua Santa</span>
+        <span class="label">Museo de Arte REMAB · Jardín de duendes y hadas en Baños</span>
         <h1>Planifica tu visita a La Aldea Mágica</h1>
-        <p class="lead">Recorre un jardín mágico y fantástico habitado por duendes y hadas entre vegetación, iluminación nocturna e historias en audioguía. Aquí tienes los precios vigentes, horarios, modalidades de recorrido y consejos para vivir una de las mejores experiencias de fantasía para toda la familia en Baños.</p>
+        <p class="hero-subtitle">Un museo-jardín de arte habitado por duendes, hadas y criaturas fantásticas.</p>
+        <p class="lead">Vive una experiencia de turismo cultural y arte fantástico en Baños de Agua Santa: recorre senderos entre vegetación e iluminación nocturna, con mediación museística en audioguía y realidad aumentada para adultos, viajes educativos y experiencias de fantasía para toda la familia.</p>
         <div class="buttons">
           <a class="btn" href="#horarios">Horarios y entradas</a>
-          <a class="btn secondary" href="#audioguias">Audioguías y AR</a>
+          <a class="btn secondary" href="#audioguias">Mediación y audioguías</a>
           <a class="btn secondary" href="https://maps.app.goo.gl/Exm64UHQDLVsebL7A" target="_blank" rel="noopener">Abrir ubicación</a>
         </div>
       </div>
@@ -207,31 +221,31 @@
     <!-- MODALIDADES: AUDIOGUÍAS Y REALIDAD AUMENTADA -->
     <section class="dark-band" id="audioguias" aria-labelledby="titulo-modalidades">
       <div class="dark-inner">
-        <span class="label">Modalidades de visita</span>
-        <h2 id="titulo-modalidades">Historias de duendes y hadas con audioguía y realidad aumentada</h2>
-        <p>Puedes pasear libremente por el jardín de duendes y hadas, pero la experiencia se transforma cuando escuchas las historias de duendes y hadas mientras caminas. Las audioguías suman contexto, símbolos y procesos creativos sin obligarte a seguir a un guía ni a un horario interno.</p>
+        <span class="label">Mediación museística e interpretación cultural</span>
+        <h2 id="titulo-modalidades">Audioguías y realidad aumentada como mediación cultural</h2>
+        <p>Puedes pasear libremente por el museo-jardín de duendes y hadas, pero la visita se profundiza al utilizar nuestras herramientas de <strong>mediación museística e interpretación</strong>. Las historias de duendes y hadas suman contexto artístico, símbolos, educación y preguntas sobre la imaginación sin obligarte a seguir un grupo.</p>
 
         <div class="grid-3" style="margin-top:34px">
           <article class="dark-card">
             <h3>Audioguía en español</h3>
-            <p>La opción recomendada para descubrir personajes, símbolos y el contexto cultural de la obra, con la voz de Catalina Lucz-Ligeti y la producción y realización de Fito Girolami.</p>
+            <p>Mediación interpretativa para conocer el arte fantástico, los símbolos y el contexto cultural de la obra, con la voz de Catalina Lucz-Ligeti y la producción y realización de Fito Girolami.</p>
           </article>
           <article class="dark-card">
             <h3>English Audio Guide</h3>
-            <p>A complete interpretive route for international visitors who want to understand the handmade artworks, characters and stories behind the garden.</p>
+            <p>Cultural mediation and interpretive route in English for international visitors exploring handmade fantasy art, duendes, fairies and the museum's story.</p>
           </article>
           <article class="dark-card">
-            <h3>Aventura KIDS</h3>
-            <p>Nueve estaciones pensadas para niños y familias, con una narración lúdica que invita a observar, buscar personajes escondidos e imaginar.</p>
+            <h3>Aventura KIDS (familiar y educativa)</h3>
+            <p>Nueve estaciones de mediación familiar y educativa que invitan a niños y adultos a observar, buscar duendes y hadas escondidos y dialogar desde el asombro.</p>
           </article>
         </div>
 
         <div class="dark-note">
-          <strong>Consejo esencial:</strong> trae tu celular con batería y auriculares para escuchar los relatos sin perder los sonidos naturales del jardín. Puedes pausar, repetir o saltar pistas libremente.
+          <strong>Consejo esencial:</strong> trae tu celular con batería y auriculares para escuchar la mediación en audio sin perder los sonidos naturales del jardín. Puedes pausar, repetir o saltar pistas libremente.
         </div>
 
         <div class="dark-note" style="margin-top:16px">
-          <strong>Realidad Aumentada en el jardín (Mundo Mágico AR):</strong> durante tu visita presencial puedes abrir <a href="/ar/">Mundo Mágico AR</a> desde el navegador de tu teléfono (sin descargar aplicaciones) y apuntar a las placas de las 11 estaciones señalizadas para activar su videoguía audiovisual. Tecnología desarrollada por La Casa del Duende®.
+          <strong>Mediación en Realidad Aumentada (Mundo Mágico AR):</strong> más allá del entretenimiento, <a href="/ar/">Mundo Mágico AR</a> amplía la interpretación museística presencial desde el navegador de tu teléfono (sin descargar apps), activando 11 estaciones audiovisuales al escanear las placas del recorrido. Tecnología desarrollada por La Casa del Duende®.
         </div>
       </div>
     </section>

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>La Aldea Mágica Baños | Jardín mágico de duendes y hadas</title>
-  <meta name="description" content="Descubre el lado mágico y fantástico de Baños en un jardín de duendes y hadas: senderos, iluminación nocturna, audioguías ES/EN/KIDS y realidad aumentada." />
+  <title>La Aldea Mágica | Museo de arte y jardín de duendes y hadas</title>
+  <meta name="description" content="Descubre el lado mágico y fantástico de Baños en un museo-jardín de arte habitado por duendes y hadas: turismo cultural, mediación con audioguías, AR y noche." />
   <meta name="author" content="Fito Girolami, Catalina Lucz-Ligeti" />
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />
   <meta name="theme-color" content="#24362c" />
@@ -17,15 +17,15 @@
   <meta property="og:locale" content="es_EC" />
   <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:site_name" content="La Aldea Mágica" />
-  <meta property="og:title" content="La Aldea Mágica Baños | Jardín mágico de duendes y hadas" />
-  <meta property="og:description" content="Un jardín mágico y fantástico habitado por duendes y hadas en Baños de Agua Santa. Senderos entre la naturaleza, luces nocturnas, audioguías incluidas y AR." />
+  <meta property="og:title" content="La Aldea Mágica | Museo de arte y jardín de duendes y hadas en Baños" />
+  <meta property="og:description" content="Un museo-jardín de arte habitado por duendes, hadas y criaturas fantásticas en Baños de Agua Santa. Turismo cultural, mediación museística con audioguías y AR." />
   <meta property="og:url" content="https://aldeamagica.art/" />
   <meta property="og:image" content="https://aldeamagica.art/imagenes/AldeaBanner.jpg" />
-  <meta property="og:image:alt" content="La Aldea Mágica: jardín de duendes y hadas en Baños de Agua Santa con esculturas originales e iluminación cálida" />
+  <meta property="og:image:alt" content="La Aldea Mágica: museo-jardín de arte con duendes y hadas en Baños de Agua Santa e iluminación cálida" />
 
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="La Aldea Mágica Baños | Jardín mágico de duendes y hadas" />
-  <meta name="twitter:description" content="Explora un jardín de duendes y hadas en Baños de Agua Santa: naturaleza, fantasía, historias con audioguía e iluminación nocturna." />
+  <meta name="twitter:title" content="La Aldea Mágica | Museo de arte y jardín de duendes y hadas" />
+  <meta name="twitter:description" content="Experiencia de turismo cultural y arte fantástico en Baños de Agua Santa: duendes, hadas, mediación museística con audioguías ES/EN/KIDS y luz nocturna." />
   <meta name="twitter:image" content="https://aldeamagica.art/imagenes/AldeaBanner.jpg" />
 
   <link rel="icon" type="image/png" href="/imagenes/favicon.png" />
@@ -39,14 +39,15 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["TouristAttraction", "Museum", "Place"],
+        "@type": ["Museum", "TouristAttraction", "Place"],
         "@id": "https://aldeamagica.art/#attraction",
         "name": "La Aldea Mágica Museo de Arte",
         "alternateName": [
+          "La Aldea Mágica",
           "Aldea Mágica Baños",
           "La Aldea Mágica Baños de Agua Santa"
         ],
-        "description": "Jardín-museo de arte en Baños de Agua Santa con esculturas originales de duendes, hadas y criaturas fantásticas creadas por Fito Girolami y Catalina Lucz-Ligeti. Incluye recorridos con audioguía en español, inglés y Aventura KIDS, iluminación nocturna y estaciones de realidad aumentada.",
+        "description": "Museo-jardín de arte en Baños de Agua Santa habitado por duendes, hadas y criaturas fantásticas creadas por Fito Girolami y Catalina Lucz-Ligeti. Experiencia de turismo cultural y arte fantástico registrada en el REMAB, con mediación museística mediante audioguías (español, inglés y Aventura KIDS), iluminación nocturna y realidad aumentada.",
         "url": "https://aldeamagica.art/",
         "sameAs": [
           "https://remab.culturaypatrimonio.gob.ec/perfilrepositorio?hash=d89d11936ead8dcd5b26e32880caa536&state",
@@ -58,9 +59,31 @@
           "https://aldeamagica.art/imagenes/aldea8.jpg",
           "https://aldeamagica.art/imagenes/aldea14.jpg"
         ],
+        "founder": [
+          {"@type": "Person", "name": "Fito Girolami", "url": "https://fitogirolami.art/"},
+          {"@type": "Person", "name": "Catalina Lucz-Ligeti", "url": "https://catalinaluczligeti.art/"}
+        ],
         "creator": [
           {"@type": "Person", "name": "Fito Girolami", "url": "https://fitogirolami.art/"},
           {"@type": "Person", "name": "Catalina Lucz-Ligeti", "url": "https://catalinaluczligeti.art/"}
+        ],
+        "knowsAbout": [
+          "Arte fantástico",
+          "Escultura contemporánea",
+          "Mediación museística",
+          "Interpretación cultural",
+          "Duendismo Cultural"
+        ],
+        "touristType": [
+          "Turismo cultural",
+          "Familias con niños",
+          "Viajeros interesados en arte y naturaleza",
+          "Visitas educativas e interpretativas"
+        ],
+        "amenityFeature": [
+          {"@type": "LocationFeatureSpecification", "name": "Audioguías de mediación cultural (Español, English y Aventura KIDS)", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Mediación audiovisual en Realidad Aumentada (Mundo Mágico AR)", "value": true},
+          {"@type": "LocationFeatureSpecification", "name": "Iluminación nocturna del museo-jardín", "value": true}
         ],
         "telephone": "+593996265267",
         "email": "contacto@lacasadelduende.art",
@@ -185,36 +208,36 @@
   <main id="contenido">
     <section class="entry">
       <div class="entry-inner">
-        <span class="label">Baños, mágico y fantástico · Jardín de duendes y hadas en Baños de Agua Santa</span>
+        <span class="label">Museo de Arte REMAB · Turismo cultural y fantástico en Baños de Agua Santa</span>
         <h1>Descubre el lado mágico y fantástico de Baños.</h1>
-        <p class="hero-subtitle">Un jardín habitado por duendes, hadas y criaturas fantásticas.</p>
-        <p class="lead">Recorre sus senderos entre la naturaleza, descubre duendes y hadas escondidos y déjate sorprender por las historias que cobran vida en este jardín mágico y fantástico.</p>
-        <p class="poetic">Camina despacio, siente la magia del paisaje y deja que cada duende y cada hada despierte tu imaginación.</p>
+        <p class="hero-subtitle">Un museo-jardín de arte habitado por duendes, hadas y criaturas fantásticas.</p>
+        <p class="lead">Recorre sus senderos entre la naturaleza, descubre duendes y hadas escondidos y vive una experiencia cultural donde la fantasía funciona como lenguaje artístico, relato e interpretación viva.</p>
+        <p class="poetic">Camina despacio, siente la magia del paisaje y deja que cada obra despierte tu curiosidad.</p>
         <div class="buttons">
           <a class="btn" href="/visitar.html">Planificar mi visita</a>
           <a class="btn secondary" href="#experiencias">Conocer las experiencias</a>
-          <a class="btn secondary" href="https://maps.app.goo.gl/Exm64UHQDLVsebL7A" target="_blank" rel="noopener">Cómo llegar</a>
+          <a class="btn secondary" href="/museo-de-arte-remab.html">Conocer el museo</a>
         </div>
       </div>
     </section>
 
     <section class="facts" aria-label="Orientación rápida para tu visita">
       <div class="facts-inner six">
-        <div class="fact"><strong>$4 USD / $2 USD</strong><span>Adultos · Niños y tercera edad (audioguías incluidas)</span></div>
+        <div class="fact"><strong>$4 USD / $2 USD</strong><span>Adultos · Niños y tercera edad (mediación en audio incluida)</span></div>
         <div class="fact"><strong>Calle Oriente, sector Coliseo</strong><span>Baños de Agua Santa · A 10–15 min a pie de la Basílica</span></div>
-        <div class="fact"><strong>20 a 45 minutos</strong><span>Recorrido libre por el jardín mágico y fantástico</span></div>
-        <div class="fact"><strong>Ideal con niños</strong><span>Experiencias de fantasía con Aventura KIDS (9 estaciones)</span></div>
+        <div class="fact"><strong>20 a 45 minutos</strong><span>Recorrido libre por el museo-jardín mágico y fantástico</span></div>
+        <div class="fact"><strong>Familiar y educativo</strong><span>Experiencias de fantasía y aprendizaje con Aventura KIDS</span></div>
         <div class="fact"><strong>De día y de noche</strong><span>Texturas y color con luz natural · Magia iluminada al anochecer</span></div>
-        <div class="fact"><strong>Arte original, no parque temático</strong><span>Duendes y hadas únicos de Fito Girolami y Catalina Lucz-Ligeti · REMAB</span></div>
+        <div class="fact"><strong>Museo de arte (REMAB)</strong><span>Arte fantástico original de Fito Girolami y Catalina Lucz-Ligeti</span></div>
       </div>
     </section>
 
     <!-- 2. EXPERIENCIA -->
     <section class="section" id="experiencias" aria-labelledby="titulo-experiencias">
       <div class="section-head">
-        <span class="label">Siete formas de vivir el jardín de duendes y hadas</span>
-        <h2 id="titulo-experiencias">Experiencias de magia y fantasía en La Aldea Mágica</h2>
-        <p>Más allá de la adrenalina y las rutas extremas, en Baños existe un jardín mágico y fantástico pensado para observar con calma, disfrutar en familia y descubrir duendes y hadas en medio de la vegetación.</p>
+        <span class="label">Turismo cultural y fantástico · Siete formas de vivir el museo-jardín</span>
+        <h2 id="titulo-experiencias">Experiencias de arte, magia y fantasía en La Aldea Mágica</h2>
+        <p>Más allá de la adrenalina y el entretenimiento masivo, en Baños existe un museo-jardín mágico y fantástico que une arte fantástico, naturaleza, educación e interpretación cultural para descubrir duendes y hadas a tu propio ritmo.</p>
       </div>
 
       <div class="exp-grid">
@@ -244,12 +267,12 @@
 
         <article class="exp-card">
           <div class="exp-media">
-            <span class="exp-tag">Fantasía en familia</span>
-            <img src="/imagenes/aldea1.jpg" width="1440" height="1800" loading="lazy" alt="Duende sonriente tocando un tambor en el jardín familiar de La Aldea Mágica" />
+            <span class="exp-tag">Familiar y educativo</span>
+            <img src="/imagenes/aldea1.jpg" width="1440" height="1800" loading="lazy" alt="Duende sonriente tocando un tambor en el museo-jardín familiar de La Aldea Mágica" />
           </div>
           <div class="exp-body">
             <h3>Experiencias de fantasía para toda la familia</h3>
-            <p>Un plan seguro y entrañable para viajar con niños en Baños. Con <strong>Aventura KIDS</strong> (nueve estaciones narradas especialmente para ellos), el jardín de duendes y hadas se transforma en un juego de búsqueda e imaginación.</p>
+            <p>Un encuentro cultural y educativo para viajar con niños en Baños. Con <strong>Aventura KIDS</strong> (nueve estaciones de mediación lúdica), el jardín de duendes y hadas fomenta la observación, la conversación en familia y la imaginación.</p>
             <div class="exp-meta"><a href="/visitar.html#audioguias">Descubrir Aventura KIDS →</a></div>
           </div>
         </article>
@@ -269,25 +292,25 @@
 
         <article class="exp-card">
           <div class="exp-media">
-            <span class="exp-tag">Relatos en audio</span>
+            <span class="exp-tag">Mediación en audio</span>
             <img src="/imagenes/aldea10.jpg" width="1536" height="2048" loading="lazy" alt="Duende con poncho andino junto a vasija de barro y estación de audioguía entre bambú en La Aldea Mágica" />
           </div>
           <div class="exp-body">
             <h3>Escuchar historias de duendes y hadas</h3>
-            <p>Incluidas con tu entrada y reproducibles desde tu celular con auriculares: <strong>Audioguía en español</strong>, <strong>English Audio Guide</strong> y <strong>Aventura KIDS</strong>. Escucha historias de duendes y hadas a tu propio ritmo.</p>
-            <div class="exp-meta"><a href="#audioguia">Cómo funciona la audioguía →</a></div>
+            <p>Herramienta de <strong>mediación museística e interpretación</strong> incluida con tu entrada: <strong>Audioguía en español</strong>, <strong>English Audio Guide</strong> y <strong>Aventura KIDS</strong> para comprender símbolos, relatos y procesos artísticos a tu ritmo.</p>
+            <div class="exp-meta"><a href="#audioguia">Cómo funciona la mediación en audio →</a></div>
           </div>
         </article>
 
         <article class="exp-card">
           <div class="exp-media">
-            <span class="exp-tag">Interactivo · AR</span>
+            <span class="exp-tag">Mediación · AR</span>
             <img src="/imagenes/aldea6.jpg" width="1440" height="1800" loading="lazy" alt="Duende sentado sobre tronco junto a una placa de estación interactiva de Mundo Mágico AR en el jardín" />
           </div>
           <div class="exp-body">
-            <h3>Descubrir la realidad aumentada</h3>
-            <p>Durante tu visita presencial puedes abrir <strong>Mundo Mágico AR</strong> directamente en el navegador de tu teléfono y apuntar a las placas del recorrido para activar 11 estaciones audiovisuales en sitio, sin descargar aplicaciones.</p>
-            <div class="exp-meta"><a href="/ar/">Abrir Mundo Mágico AR (uso en el jardín) →</a></div>
+            <h3>Realidad aumentada para la interpretación</h3>
+            <p>Durante la visita presencial, <strong>Mundo Mágico AR</strong> amplía la mediación cultural del museo: se abre en el navegador de tu teléfono (sin descargar apps) y activa 11 estaciones audiovisuales al escanear las placas del recorrido.</p>
+            <div class="exp-meta"><a href="/ar/">Abrir Mundo Mágico AR (uso en el museo-jardín) →</a></div>
           </div>
         </article>
 
@@ -309,22 +332,22 @@
     <section class="section-band" id="diferenciacion" aria-labelledby="titulo-diferenciacion">
       <div class="section">
         <div class="section-head">
-          <span class="label">Por qué visitar este jardín de duendes y hadas</span>
-          <h2 id="titulo-diferenciacion">Arte original y relatos vivos, no un parque temático convencional</h2>
-          <p>En Baños de Agua Santa existen escenarios diseñados solo para tomar una fotografía rápida. La Aldea Mágica propone algo esencialmente distinto: un jardín mágico y fantástico creado y cuidado por sus propios artistas, donde cada duende y cada hada nació como obra irrepetible para detenerse, escuchar y sentir.</p>
+          <span class="label">Museo de arte y turismo cultural · No un parque temático</span>
+          <h2 id="titulo-diferenciacion">La fantasía como lenguaje artístico y mediación cultural</h2>
+          <p>En Baños de Agua Santa existen atracciones fotográficas y espacios de entretenimiento convencional. La Aldea Mágica pertenece a otra categoría: es un <strong>museo de arte</strong> al aire libre donde la fantasía opera como lenguaje artístico, recurso narrativo y vehículo de mediación museística, educación e interpretación.</p>
         </div>
         <div class="grid-3">
           <article class="border-card">
-            <h3>Duendes y hadas hechos a mano</h3>
-            <p>Ninguna figura es producida en serie. Es <strong>arte original inspirado en el universo fantástico</strong>, modelado por <strong>Fito Girolami y Catalina Lucz-Ligeti</strong>, cuya trayectoria y catálogo residen en <a href="https://lacasadelduende.art/" target="_blank" rel="noopener">La Casa del Duende®</a>.</p>
+            <h3>Arte fantástico y autoría</h3>
+            <p>Ninguna figura es producida en serie. Cada duende y cada hada constituye <strong>arte original inspirado en el universo fantástico</strong>, creado por <strong>Fito Girolami y Catalina Lucz-Ligeti</strong>, cuya trayectoria y catálogo residen en <a href="https://lacasadelduende.art/" target="_blank" rel="noopener">La Casa del Duende®</a>.</p>
           </article>
           <article class="border-card">
-            <h3>Naturaleza, pausa y fantasía</h3>
-            <p>La vegetación viva, el agua, el paso del día a la noche y las historias de duendes y hadas en audioguía convierten el recorrido en una experiencia sensible para parejas, viajeros curiosos y familias.</p>
+            <h3>Mediación museística y educación</h3>
+            <p>Las historias de duendes y hadas en audioguía, el recorrido familiar <strong>Aventura KIDS</strong> y las estaciones de realidad aumentada funcionan como herramientas de interpretación para observar, dialogar y hacerse preguntas.</p>
           </article>
           <article class="border-card">
-            <h3>Identidad cultural de Baños</h3>
-            <p>Impulsa el turismo mágico y fantástico de Baños desde el arte contemporáneo y el <strong>Duendismo Cultural</strong>, con respaldo documental y registro oficial en el REMAB.</p>
+            <h3>Experiencia cultural en Baños</h3>
+            <p>Une la naturaleza andino-amazónica con el arte contemporáneo y el <strong>Duendismo Cultural</strong>, consolidando el turismo cultural y fantástico de Baños con respaldo documental verificable.</p>
           </article>
         </div>
       </div>
@@ -333,9 +356,9 @@
     <!-- AUDIOGUÍA Y REALIDAD AUMENTADA -->
     <section class="dark-band night" id="audioguia" aria-labelledby="titulo-audioguia">
       <div class="dark-inner">
-        <span class="label">La forma recomendada de recorrer la Aldea</span>
-        <h2 id="titulo-audioguia">Relatos en tu oído y estaciones interactivas</h2>
-        <p>Puedes caminar libremente por los senderos, pero la experiencia cobra otra dimensión cuando escuchas las audioguías incluidas. Suman historias, símbolos, preguntas y detalles que no se ven a primera vista, sin obligarte a seguir un grupo.</p>
+        <span class="label">Mediación museística e interpretación cultural</span>
+        <h2 id="titulo-audioguia">Audioguías y realidad aumentada como mediación cultural</h2>
+        <p>Más que un recurso de entretenimiento, las audioguías incluidas y las estaciones interactivas son dispositivos de <strong>mediación cultural e interpretación</strong>: conectan cada obra con sus símbolos, procesos artísticos, preguntas sobre la imaginación y diálogo con el territorio, sin imponerte un guía ni un ritmo fijo.</p>
 
         <div class="grid-3" style="margin-top:32px">
           <article class="dark-card">
@@ -459,16 +482,16 @@
     <section class="legitimacy" id="museo-remab" aria-labelledby="titulo-remab">
       <div class="section">
         <div class="section-head">
-          <span class="label">Respaldo institucional y curatorial · REMAB</span>
-          <h2 id="titulo-remab">Un museo de arte con autoría, archivo y trayectoria</h2>
-          <p>Detrás del asombro del recorrido hay más de una década de creación artística independiente, investigación cultural y respaldo institucional verificable.</p>
+          <span class="label">Reconocimiento institucional verificable · REMAB</span>
+          <h2 id="titulo-remab">Identidad museística, autoría y archivo documental</h2>
+          <p>Distinguimos con claridad la invitación turística del respaldo institucional verificable: detrás del recorrido experiencial existe un museo de arte registrado, autoría documentada e investigación cultural abierta.</p>
         </div>
 
         <div class="grid-3">
           <article class="card">
-            <h3>Museo registrado en el REMAB</h3>
-            <p><strong>La Aldea Mágica Museo de Arte</strong> forma parte del <strong>Registro Ecuatoriano de Museos, Archivos Históricos y Bibliotecas (REMAB)</strong>. La visita propone contemplación, arte, imaginación y reflexión, no rituales ni superstición.</p>
-            <p><a href="/museo-de-arte-remab.html">Conocer el museo y su registro →</a><br />
+            <h3>Registro oficial en el REMAB</h3>
+            <p><strong>La Aldea Mágica Museo de Arte</strong> integra el <strong>Registro Ecuatoriano de Museos, Archivos Históricos y Bibliotecas (REMAB)</strong> (certificado validado el 27 de octubre de 2026). El reconocimiento corresponde específicamente a su perfil institucional verificable; la visita propone arte, educación, interpretación y reflexión, no rituales ni superstición.</p>
+            <p><a href="/museo-de-arte-remab.html">Conocer el museo y su registro REMAB →</a><br />
             <a href="https://remab.culturaypatrimonio.gob.ec/perfilrepositorio?hash=d89d11936ead8dcd5b26e32880caa536&amp;state" target="_blank" rel="noopener">Consultar ficha oficial en REMAB</a></p>
           </article>
 
